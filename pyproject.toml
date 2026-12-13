@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "socialfetch"
+version = "0.1.0"
+description = "Official Python SDK for Social Fetch — one unified API for 87 social media & web platforms (TikTok, Instagram, YouTube, X/Twitter, Reddit, LinkedIn) with 1,114 live operations, transcripts, and hosted MCP."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Social Freak Ltd", email = "support@socialfetch.dev" },
+]
+keywords = [
+  "social-media-api",
+  "tiktok-api",
+  "instagram-api",
+  "youtube-transcript-api",
+  "linkedin-api",
+  "reddit-api",
+  "twitter-api",
+  "x-api",
+  "facebook-ad-library",
+  "web-scraping-api",
+  "mcp",
+  "ai-agents",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = [
+  "httpx>=0.27,<1.0",
+]
+
+[project.urls]
+Homepage = "https://www.socialfetch.dev"
+Documentation = "https://www.socialfetch.dev/docs"
+Pricing = "https://www.socialfetch.dev/pricing"
+Repository = "https://github.com/social-freak-ltd/socialfetch-python"
+Issues = "https://github.com/social-freak-ltd/socialfetch-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/socialfetch"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/README.md",
+  "/LICENSE",
+  "/PUBLISHING.md",
+  "/pyproject.toml",
+]
